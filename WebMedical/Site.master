@@ -1,0 +1,303 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+    <title>Medicare</title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <style>
+        /* General Styling */
+        .bo {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header Styling */
+        .he {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: #009688;
+            border-bottom: 1px solid #009688;
+        }
+
+        /* Logo Container Styling */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px; /* Space between logo and text */
+        }
+
+        /* Logo Image Styling */
+        .logo img {
+            height: 85px;
+        }
+
+        /* Logo Text Styling */
+        .logo h1 {
+            margin: 0;
+            font-size: 24px;
+            color: azure;
+        }
+
+        /* Icons Section Styling */
+        .icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .icon {
+            position: relative;
+            font-size: 30px;
+            color: #00000045;
+            cursor: pointer;
+        }
+
+        /* Counter Badge Styling */
+        .counter {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: #bfc264;
+            color: rgb(0, 0, 0);
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 50%;
+            padding: 5px;
+            height: 20px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Hover Effect */
+        .icon:hover {
+            color: #4a523f;
+        }
+
+        /* Login Button Styling */
+        .login-btn {
+            background-color: #f8f9fa;
+            color: #009688;
+            border: none;
+            padding: 8px 15px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        /* CSS for centering the navigation menu */
+        .menu-container {
+            display: flex;
+            justify-content: center; /* This centers the menu horizontally */
+            width: 100%;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center; /* Ensure the menu items are aligned centrally */
+            gap: 20px; /* Space between menu items */
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: black; /* Adjust link color */
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #009688; /* Highlight color on hover */
+        }
+             .footer {
+            text-align: center;
+            padding: 15px 20px;
+            background-color: #009688; /* Teal */
+            color: #FFFFFF; /* White */
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        .footer .row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .footer .column {
+            flex: 1;
+            min-width: 200px;
+            margin: 5px 0;
+        }
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .footer p, .footer a {
+            color: #bdc3c7;
+            text-decoration: none;
+            font-size: 12px;
+        }
+        .footer a:hover {
+            color: #ffffff;
+        }
+        .footer .social-icons {
+            margin-top: 5px;
+        }
+        .footer .social-icons a {
+            margin: 0 5px;
+            color:rgba(255, 255, 255, 0.85);
+            font-size: 16px;
+        }
+        .footer .social-icons img {
+            width: 20px;
+            height: 20px;
+            margin: 0 3px;
+            vertical-align: middle;
+        }
+        .footer .map {
+            margin-top: 5px;
+        }
+        .footer iframe {
+            width: 100%;
+            max-width: 300px;
+            height: 80px;
+            border: 0;
+        }
+        .footer .copyright {
+            margin-top: 10px;
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body class="bo">
+    <!-- Form Tag -->
+    <form id="form1" runat="server">
+
+        <!-- Header Section -->
+        <header class="he">
+            <!-- Logo -->
+<div class="logo">
+  <a href="Default.aspx">
+    
+<asp:Image ID="Image1" ImageUrl="~/Home Page/Pi7-Image-Cropper.png" runat="server"></asp:Image>
+  </a>
+  &nbsp;&nbsp;
+  <h1>Medicare</h1>
+</div>
+
+                <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+
+               &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+
+                         <a href="~/Account/Login.aspx" ID="HeadLoginStatus0" runat="server"></a> 
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+
+                        Welcome <span class="bold"><asp:LoginName ID="HeadLoginName" runat="server" /></span>
+                        [ <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Log Out" LogoutPageUrl="~/"/> ]
+                    </LoggedInTemplate>
+                </asp:LoginView>
+            </div>
+
+           
+
+            </div>
+        </header>
+
+        <!-- Menu Section -->
+        <div class="clear hideSkiplink">
+            <!-- Wrap the Menu in a div with a class to center it -->
+            <div class="menu-container">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu"
+                    EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal"
+                    onmenuitemclick="NavigationMenu_MenuItemClick">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="home.aspx" Text="Home"/>
+                        <asp:MenuItem NavigateUrl="" Text="Categories">
+                            <asp:MenuItem NavigateUrl="Baby%20Product/baby%20products.aspx" Text="Baby Product" Value="Baby Product"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="health%20and%20fitnes.aspx" Text="Health and Fitness" Value="Health and Fitness"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="Self Medication/self medication.aspx" Text="Self Medication" Value="Skin Care"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/devices.aspx" Text="Devices"/>
+                        <asp:MenuItem NavigateUrl="Feedback.aspx" Text="Feedback"/>
+                        <asp:MenuItem NavigateUrl="" Text="Medicines">
+                            <asp:MenuItem NavigateUrl="Medicines/Tablets/A.aspx" Text="Tablets" Value="Baby Product"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="Medicines/Tablets/Sryup/A.aspx" Text="Syrup & Cream" Value="Health and Fitness"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/Member/Default.aspx" Text="Member"/>
+                        <asp:MenuItem NavigateUrl="~/Doctor/Default.aspx" Text="Doctor"/>
+
+                        <asp:MenuItem NavigateUrl="~/Admin/Default.aspx" Text="Admin"/>
+
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+
+        <!-- Main Content Section -->
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+          <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <h3>About Us</h3>
+                    <p>Providing quality services to meet your needs.</p>
+                </div>
+                <div class="column">
+                    <h3>Our Location</h3>
+                    <div class="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60282.58785924852!2d74.54843987094686!3d16.85241893540319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc05b4d6e7cf4a3%3A0x25629239b22b1d94!2sSangli%2C%20Maharashtra%2C%20India!5e0!3m2!1sen!2sin!4v1692817520316!5m2!1sen!2sin" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="column">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+                        </a>
+                        <a href="https://www.twitter.com" target="_blank">
+                            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+                        </a>
+                        <a href="https://www.instagram.com" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 MEDICARE. All rights reserved.
+            </div>
+        </div>
+    </footer>
+        <div class="clear"></div>
+    </form>
+</body>
+</html>
